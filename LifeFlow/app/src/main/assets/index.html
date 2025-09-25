@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LifeFlow - Organizador Personal</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div id="loginScreen" class="login-container">
+        <div class="login-box">
+            <h1 class="login-title">LifeFlow</h1>
+            <div class="input-group">
+                <label for="masterPassword">Ingrese su password</label>
+                <input type="password" id="masterPassword" placeholder="Ingresa tu clave maestra">
+            </div>
+            <button class="login-button" onclick="attemptLogin()">Acceder</button>
+            <p id="loginError" style="color: var(--danger); margin-top: 15px; text-align: center; display: none;">Clave incorrecta</p>
+        </div>
+    </div>
+</body>
+</html>
