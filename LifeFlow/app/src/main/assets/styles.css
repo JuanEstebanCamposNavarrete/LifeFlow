@@ -1,7 +1,7 @@
 
 :root {
-    --primary: #4361ee;
-    --secondary: #3a0ca3;
+    --primary: #3df2cd;
+    --secondary: #67dade;
     --success: #4cc9f0;
     --warning: #f72585;
     --danger: #e63946;
@@ -18,8 +18,16 @@
 }
 
 body {
-    background-color: #f5f7fb;
-    color: var(--dark);
+     background: linear-gradient(to bottom,
+            #3df2cd,
+            #5af5d6,
+            #68efda,
+            #65e3dd,
+            #367dae
+        );
+        color: var(--dark);
+        height: 100vh;
+        margin: 0;
 }
 
 .app-container {
@@ -27,7 +35,6 @@ body {
     min-height: 100vh;
 }
 
-/* Panel lateral */
 .sidebar {
     width: 250px;
     background: white;
@@ -71,7 +78,6 @@ body {
     text-align: center;
 }
 
-/* Contenido principal */
 .main-content {
     flex: 1;
     padding: 20px;
@@ -100,7 +106,6 @@ body {
     font-weight: 500;
 }
 
-/* Tarjetas de vista */
 .view-card {
     background: white;
     border-radius: 10px;
@@ -109,13 +114,12 @@ body {
     margin-bottom: 20px;
 }
 
-/* Login */
 .login-container {
     display: flex;
     justify-content: center;
     align-items: center;
     height: 100vh;
-    background: linear-gradient(135deg, #4361ee 0%, #3a0ca3 100%);
+    background: linear-gradient(135deg, #3df2cd 0%, #67dade 100%);
 }
 
 .login-box {
